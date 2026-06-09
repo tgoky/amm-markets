@@ -1,0 +1,43 @@
+# Compiler files
+cache/
+out/
+
+# Foundry
+broadcast/
+artifacts/
+
+# Node.js
+node_modules/
+
+# Next.js
+.next/
+.vercel/
+
+# Build outputs
+dist/
+build/
+
+# Logs
+.logs/
+.ignore/
+*.log
+
+# Docs
+docs/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+
+# Ignore development broadcast logs
+!/broadcast
+/broadcast/*/31337/
+/broadcast/**/dry-run/
