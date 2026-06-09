@@ -177,7 +177,8 @@ export default function Home() {
             </div>
           </div>
 
-          <aside className="hidden xl:flex flex-col w-52 border-l border-zinc-900 bg-[#050505] flex-shrink-0">
+          {/* Right sidebar — real wallet positions */}
+<aside className="hidden lg:flex flex-col w-52 border-l border-zinc-900 bg-[#050505] flex-shrink-0">
             <div className="h-14 px-5 flex items-end pb-3 border-b border-zinc-900 flex-shrink-0">
               <p className="text-[10px] font-extrabold text-zinc-600 uppercase tracking-[0.12em]">
                 Your Positions

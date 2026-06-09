@@ -6,7 +6,7 @@ import { formatUnits } from "viem";
 
 import { CONDITIONAL_TOKENS_ABI, USDC_ADDRESS } from "@/lib/abi";
 
-const CTF_ADDRESS = process.env.NEXT_PUBLIC_CTF_ADDRESS as `0x${string}`;
+const CTF_ADDRESS = "0x7ff999704eb3617E705117834675d1a7adEf3758";
 
 interface Market {
   id: number;
